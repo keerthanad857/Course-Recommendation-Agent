@@ -1,0 +1,27 @@
+
+[
+  {
+    "name": "Keerthana",
+    "background": "BE Information Science",
+    "skills": ["python"],
+    "goal": "AI Engineer"
+  },
+  {
+    "name": "Rahul",
+    "background": "BCA",
+    "skills": ["sql"],
+    "goal": "Data Analyst"
+  },
+  {
+    "name": "Sneha",
+    "background": "BSc Computer Science",
+    "skills": ["html", "css"],
+    "goal": "Full Stack Developer"
+  },
+  {
+    "name": "Arjun",
+    "background": "BE Electronics",
+    "skills": ["c"],
+    "goal": "Software Engineer"
+  }
+]

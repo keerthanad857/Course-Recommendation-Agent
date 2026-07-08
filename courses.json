@@ -1,0 +1,33 @@
+
+[
+  {
+    "course": "Python Programming",
+    "skills": ["python", "programming"],
+    "level": "Beginner",
+    "duration": "6 weeks"
+  },
+  {
+    "course": "SQL for Data Analysis",
+    "skills": ["sql", "database"],
+    "level": "Beginner",
+    "duration": "4 weeks"
+  },
+  {
+    "course": "Machine Learning Basics",
+    "skills": ["python", "machine learning"],
+    "level": "Intermediate",
+    "duration": "8 weeks"
+  },
+  {
+    "course": "Data Structures and Algorithms",
+    "skills": ["dsa", "problem solving"],
+    "level": "Intermediate",
+    "duration": "10 weeks"
+  },
+  {
+    "course": "Generative AI Fundamentals",
+    "skills": ["ai", "llm"],
+    "level": "Intermediate",
+    "duration": "5 weeks"
+  }
+]
